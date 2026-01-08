@@ -1,41 +1,22 @@
-# Data files (too large for git)
+# Raw data and reference 
+data/
+reference/
+results/
+
+# Heavy tool data 
+tools/
+
+# NGS file types
 *.fastq
 *.fastq.gz
-*.fq
-*.fq.gz
 *.bam
-*.bam.bai
-*.sam
-
-# Reference files
-*.fna
-*.fna.*
-*.fa
-*.fa.*
-*.fasta
-*.fasta.*
-*.dict
-
-# Results
+*.bai
 *.vcf
 *.vcf.gz
-*.vcf.gz.tbi
-*.vcf.idx
-
-# Temporary files
-*.tmp
-*.temp
-work/
-.nextflow/
-.nextflow.*
-
-# Logs
+*.idx
+*.tbi
 *.log
 
-# SnpEff databases
-tools/snpEff/data/
-
-# System files
+# Misc
 .DS_Store
-*~
-*.swp
+*.tmp
